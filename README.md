@@ -1,3 +1,3 @@
 # area-test
 
-DEMO AREA
+AREA TEST
